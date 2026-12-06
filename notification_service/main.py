@@ -20,6 +20,7 @@ app = FastAPI(
     summary=settings.SERVICE_DESCRIPTION,
     version=settings.VERSION,
     lifespan=lifespan,
+    strict_content_type=False,  # keep accepting JSON bodies sent without Content-Type, as before 0.132
 )
 
 # CORS
